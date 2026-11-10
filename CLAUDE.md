@@ -19,7 +19,7 @@ index.html · services.html · about.html · areas.html · faq.html · contact.h
 - Fonts (Google Fonts CDN): Bricolage Grotesque (headlines), Instrument Sans (body)
 
 ## Contact / forms
-- Phone (615) 290-1866 · email **info@shinenova.net** · Mon–Fri 8am–5pm (search all .html to change; previous site used hilal@shinenova.net)
+- Phone (615) 485-9881 · email **info@shinenova.net** · Mon–Fri 8am–5pm (search all .html to change; previous site used hilal@shinenova.net)
 - Lead forms → Web3Forms (hidden `access_key` input in index.html + contact.html), delivered to info@shinenova.net
 
 ## Known content notes

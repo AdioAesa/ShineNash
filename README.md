@@ -7,7 +7,7 @@ Static site (plain HTML/CSS/JS, no build step). Open `index.html` or host the fo
 index.html · services.html · about.html · areas.html · faq.html · contact.html
 
 ## Before launch — things to replace
-- **Phone / email / hours** — now (615) 290-1866 · info@shinenova.net · Mon–Fri 8am–5pm. To change, search for `(615) 290-1866`, `+16152901866`, and `info@shinenova.net` in all `.html` files.
+- **Phone / email / hours** — now (615) 485-9881 · info@shinenova.net · Mon–Fri 8am–5pm. To change, search for `(615) 485-9881`, `+16154859881`, and `info@shinenova.net` in all `.html` files.
 - **Lead forms** — connected to Web3Forms (key in the hidden `access_key` input in `index.html` and `contact.html`); requests are emailed to info@shinenova.net.
 - **Reviews (hidden)** — the Reviews page, homepage testimonials, the "4.9 / 180+ Google reviews" badge and the About-page stats were sample content, so they were removed before launch. Copies are in `.backup-reviews/` (don't upload that folder). Bring them back with real reviews only.
 - **About story & stats** — `about.html` has a bracketed placeholder for the founder story.

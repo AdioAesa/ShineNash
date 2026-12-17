@@ -399,3 +399,13 @@ p { margin: 0 0 1em; }
 /* Rating badge hangs off the bottom edge so it doesn't cover the room */
 .hero__visual .hero__badge { left: 24px; bottom: 0; }
 @media (max-width: 600px) { .hero__visual { padding-bottom: 0; } .hero__visual .hero__badge { position: static; margin-top: 14px; display: inline-flex; } }
+
+/* One-time price list (services page) */
+.pricelist { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(16px, 3vw, 32px); }
+.pricelist__head { display: flex; justify-content: space-between; padding: 0 12px 12px; font-size: 13.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); border-bottom: 2px solid var(--ink); }
+.pricelist ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: clamp(24px, 4vw, 56px); }
+.pricelist li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 12px; border-bottom: 1px solid var(--line); break-inside: avoid; color: var(--ink-2); }
+.pricelist li strong { font-family: var(--display); font-size: 19px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.pricelist__note { margin: 20px 0 0; color: var(--ink-2); }
+.pricelist__note a { color: var(--turq-deep); font-weight: 600; }
+@media (max-width: 720px) { .pricelist ol { columns: 1; } }

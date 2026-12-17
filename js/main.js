@@ -112,6 +112,15 @@
     });
   });
 
+  // Sq Ft price picker
+  document.querySelectorAll('[data-sqft]').forEach((box) => {
+    const sel = box.querySelector('select');
+    const out = box.querySelector('[data-sqft-price]');
+    const show = () => (out.textContent = '$' + Number(sel.value).toLocaleString('en-US'));
+    sel.addEventListener('change', show);
+    show();
+  });
+
   // Footer year
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
 })();

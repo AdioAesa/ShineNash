@@ -400,12 +400,16 @@ p { margin: 0 0 1em; }
 .hero__visual .hero__badge { left: 24px; bottom: 0; }
 @media (max-width: 600px) { .hero__visual { padding-bottom: 0; } .hero__visual .hero__badge { position: static; margin-top: 14px; display: inline-flex; } }
 
-/* One-time price list (services page) */
-.pricelist { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: clamp(16px, 3vw, 32px); }
-.pricelist__head { display: flex; justify-content: space-between; padding: 0 12px 12px; font-size: 13.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); border-bottom: 2px solid var(--ink); }
-.pricelist ol { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: clamp(24px, 4vw, 56px); }
-.pricelist li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 13px 12px; border-bottom: 1px solid var(--line); break-inside: avoid; color: var(--ink-2); }
-.pricelist li strong { font-family: var(--display); font-size: 19px; color: var(--ink); font-variant-numeric: tabular-nums; }
+/* Deep-clean price picker (Sq Ft dropdown) */
+.sqft { display: flex; flex-wrap: wrap; align-items: flex-end; gap: clamp(24px, 5vw, 72px); padding-block: clamp(20px, 3vw, 32px); border-block: 2px solid var(--turq-soft); }
+.sqft__pick { flex: 1 1 340px; max-width: 520px; }
+.sqft__label { display: block; font-family: var(--display); font-weight: 700; font-size: clamp(24px, 2.4vw, 30px); color: var(--ink); margin-bottom: 14px; }
+.sqft__selectwrap { position: relative; }
+.sqft__selectwrap::after { content: ""; position: absolute; right: 22px; top: 50%; width: 12px; height: 12px; border-right: 3px solid var(--ink-2); border-bottom: 3px solid var(--ink-2); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.sqft__select { width: 100%; appearance: none; -webkit-appearance: none; background: var(--paper); color: var(--ink-2); font: inherit; font-size: 18px; padding: 18px 56px 18px 22px; border: 2px solid var(--turq); border-radius: var(--radius-s); cursor: pointer; }
+.sqft__select:focus { outline: none; box-shadow: 0 0 0 4px var(--turq-soft); }
+.sqft__result { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
+.sqft__caption { flex-basis: 100%; font-size: 13.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.sqft__price { font-family: var(--display); font-size: clamp(40px, 5vw, 56px); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
 .pricelist__note { margin: 20px 0 0; color: var(--ink-2); }
 .pricelist__note a { color: var(--turq-deep); font-weight: 600; }
-@media (max-width: 720px) { .pricelist ol { columns: 1; } }

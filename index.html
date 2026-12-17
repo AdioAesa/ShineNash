@@ -97,11 +97,18 @@
 <section class="section" id="prices"><div class="container">
   <div class="section-head">
     <h2><span class="nova nova--pink"></span>Deep cleaning prices</h2>
-    <p class="lead">Flat prices by home size — no hourly billing, no surprises. Find your square footage and you have your number.</p>
+    <p class="lead">Flat prices by home size — no hourly billing, no surprises. Choose your home size to see your price.</p>
   </div>
-  <div class="pricelist">
-    <div class="pricelist__head"><span>Home size</span><span>Deep clean price</span></div>
-    <ol><li><span>Under 600 sq ft</span><strong>$200</strong></li><li><span>601 – 1,200 sq ft</span><strong>$235</strong></li><li><span>1,201 – 1,500 sq ft</span><strong>$250</strong></li><li><span>1,501 – 1,800 sq ft</span><strong>$275</strong></li><li><span>1,801 – 2,100 sq ft</span><strong>$315</strong></li><li><span>2,101 – 2,400 sq ft</span><strong>$355</strong></li><li><span>2,401 – 2,700 sq ft</span><strong>$385</strong></li><li><span>2,701 – 3,000 sq ft</span><strong>$420</strong></li><li><span>3,001 – 3,400 sq ft</span><strong>$472</strong></li><li><span>3,401 – 4,000 sq ft</span><strong>$556</strong></li><li><span>4,001 – 4,500 sq ft</span><strong>$648</strong></li><li><span>4,501 – 5,000 sq ft</span><strong>$720</strong></li><li><span>5,001 – 5,500 sq ft</span><strong>$794</strong></li><li><span>5,501 – 6,000 sq ft</span><strong>$867</strong></li><li><span>6,001 – 6,500 sq ft</span><strong>$920</strong></li><li><span>6,501 – 7,000 sq ft</span><strong>$1,014</strong></li><li><span>7,001 – 7,500 sq ft</span><strong>$1,088</strong></li><li><span>7,501 – 8,000 sq ft</span><strong>$1,161</strong></li></ol>
+  <div class="sqft" data-sqft>
+    <div class="sqft__pick">
+      <label class="sqft__label" for="sqft-select">Sq Ft</label>
+      <div class="sqft__selectwrap"><select id="sqft-select" class="sqft__select" aria-describedby="sqft-price"><option value="200">Homes Under 600 Square Ft.</option><option value="235">601 – 1,200 Square Ft.</option><option value="250">1,201 – 1,500 Square Ft.</option><option value="275">1,501 – 1,800 Square Ft.</option><option value="315">1,801 – 2,100 Square Ft.</option><option value="355">2,101 – 2,400 Square Ft.</option><option value="385">2,401 – 2,700 Square Ft.</option><option value="420">2,701 – 3,000 Square Ft.</option><option value="472">3,001 – 3,400 Square Ft.</option><option value="556">3,401 – 4,000 Square Ft.</option><option value="648">4,001 – 4,500 Square Ft.</option><option value="720">4,501 – 5,000 Square Ft.</option><option value="794">5,001 – 5,500 Square Ft.</option><option value="867">5,501 – 6,000 Square Ft.</option><option value="920">6,001 – 6,500 Square Ft.</option><option value="1014">6,501 – 7,000 Square Ft.</option><option value="1088">7,001 – 7,500 Square Ft.</option><option value="1161">7,501 – 8,000 Square Ft.</option></select></div>
+    </div>
+    <div class="sqft__result" id="sqft-price" aria-live="polite">
+      <span class="sqft__caption">Deep clean price</span>
+      <strong class="sqft__price" data-sqft-price>$200</strong>
+      <a class="btn btn--primary" href="contact.html">Book this clean</a>
+    </div>
   </div>
   <p class="pricelist__note">Larger than 8,000 sq ft? <a href="contact.html">Ask us for a custom quote.</a></p>
 </div></section>
